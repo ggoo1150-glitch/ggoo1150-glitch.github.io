@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanghyun Seo, sport marketing</title>
+<meta name="description" content="MSc Sport Marketing student in London. 842,000 views on my own channel, 397 Instagram posts analysed, and event days at Tottenham Hotspur Stadium across the Premier League, the NFL, BTS and BIGBANG.">
+<meta property="og:title" content="Sanghyun Seo, sport marketing">
+<meta property="og:description" content="Watch. Buy. Return. What makes sports fans do all three.">
+<meta property="og:url" content="https://ggoo1150-glitch.github.io/">
+<meta property="og:image" content="https://ggoo1150-glitch.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23061033'/%3E%3Ctext x='16' y='23' font-family='Arial Narrow,Arial' font-weight='700' font-size='17' text-anchor='middle' fill='%23c6ec3a'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Albert+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Theme: hallmark "sport" (results-sheet material), adapted. Rules checked against
+   anthropics/skills frontend-design, Nutlope/hallmark Floor 1-14 and heydamir/unslop.
+   Signature: a stadium ribbon board of the event days, under the real Mort Ball thumbnails with English titles. */
+:root{
+  --paper:oklch(98% .005 250);
+  --paper-2:oklch(95% .006 250);
+  --paper-3:oklch(91.5% .007 250);
+  --ink:oklch(16% .08 260);
+  --ink-2:oklch(22% .06 258);
+  --muted:oklch(48% .02 250);
+  --rule:oklch(80% .008 250);
+  --rule-2:oklch(36% .06 255);
+  --volt:oklch(88% .2 120);
+  --volt-deep:oklch(52% .14 125);
+  --on-ink:oklch(98% .005 250);
+  --on-ink-2:oklch(80% .02 255);
+  --display:"Saira Condensed", "Arial Narrow", sans-serif;
+  --body:"Albert Sans", system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, monospace;
+  --max:1240px;
+  --pad:clamp(20px,4vw,48px);
+  --r:4px;
+}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-color .2s}
+a:hover{text-decoration-color:var(--volt-deep)}
+:focus-visible{outline:2px solid var(--volt-deep);outline-offset:3px}
+.ink :focus-visible{outline-color:var(--volt)}
+::selection{background:var(--volt);color:var(--ink)}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;background:var(--volt);color:var(--ink);padding:8px 12px;z-index:20}
+
+h1,h2,h3,.fig,.btn,.brand{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:-.015em;line-height:.95;overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(64px,10.5vw,164px);line-height:.86}
+h2{font-size:clamp(40px,5.4vw,76px)}
+h3{font-size:clamp(26px,2.4vw,32px);line-height:1}
+p{max-width:62ch}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.num{font-variant-numeric:tabular-nums}
+
+/* nav */
+.nav{position:absolute;inset:0 0 auto;z-index:5}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;color:var(--on-ink)}
+.brand{font-size:22px;text-decoration:none}
+.nav nav{display:flex;gap:28px;align-items:center;font-size:15px;font-weight:500}
+.nav nav a{text-decoration:none;color:var(--on-ink-2);transition:color .2s}
+.nav nav a:hover{color:var(--on-ink)}
+.nav nav a.btn-volt,.nav nav a.btn-volt:hover{color:var(--ink)}
+@media (max-width:640px){.nav nav .hide-s{display:none}}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 22px;border:2px solid transparent;border-radius:var(--r);font-size:19px;text-decoration:none;line-height:1;transition:background-color .2s,color .2s,border-color .2s}
+.btn-volt{background:var(--volt);color:var(--ink)}
+.btn-volt:hover{background:oklch(92% .2 120)}
+.btn-line{border-color:currentColor}
+.btn-line:hover{background:var(--on-ink);color:var(--ink);border-color:var(--on-ink)}
+.nav .btn{height:38px;font-size:16px;padding:0 14px}
+
+/* hero */
+.ink{background:var(--ink);color:var(--on-ink)}
+.hero{padding-top:72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,64px);align-items:end;padding-block:clamp(40px,7vh,88px) clamp(40px,6vh,72px)}
+.hero h1 span{display:block}
+.hero h1 .v{color:var(--volt)}
+.lede{margin-top:28px;font-size:clamp(18px,1.5vw,21px);color:var(--on-ink-2);max-width:38ch}
+.lede b{color:var(--on-ink);font-weight:500}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.wall figure{margin:0;min-width:0}
+.wall figure:first-child{grid-column:span 2}
+.wall a{position:relative;display:block;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:var(--ink-2)}
+.wall figcaption{margin-top:8px;font-size:14px;line-height:1.4;color:var(--on-ink-2)}
+.wall figcaption b{color:var(--on-ink);font-weight:500}
+.wall .vw{display:block;margin-bottom:2px;font:500 13px/1.4 var(--mono);color:var(--volt)}
+.wall img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.wall a:hover img,.wall a:focus-visible img{transform:scale(1.04)}
+.wall .tag{position:absolute;left:0;bottom:0;background:var(--volt);color:var(--ink);font:800 26px/1 var(--display);padding:8px 12px 6px;border-top-right-radius:var(--r)}
+.wall-cap{margin-top:12px;font-size:14px;color:var(--on-ink-2)}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);align-items:start}}
+
+/* ribbon board */
+.ribbon{display:flex;border-top:1px solid var(--rule-2);background:oklch(12% .06 260);font:500 14px/1 var(--mono);text-transform:uppercase;letter-spacing:.04em;overflow:hidden}
+.ribbon b{flex:none;background:var(--volt);color:var(--ink);padding:16px 18px;font-weight:500;z-index:1}
+.ribbon .track{display:flex;flex:none;animation:run 48s linear infinite}
+.ribbon:hover .track{animation-play-state:paused}
+.ribbon ul{display:flex;flex:none;list-style:none;padding:0}
+.ribbon li{padding:16px 0 16px 28px;white-space:nowrap;color:var(--on-ink)}
+.ribbon li::after{content:"";display:inline-block;width:7px;height:7px;margin-left:28px;border-radius:50%;background:var(--volt);vertical-align:2px}
+.ribbon time{color:var(--volt)}
+@keyframes run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ribbon .track{animation:none}.ribbon{overflow-x:auto}}
+@media (max-width:640px){.ribbon{font-size:12px}.ribbon b{padding:14px 12px}.ribbon b span{display:none}}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--rule-2);border-bottom:1px solid var(--rule)}
+.figs div{padding:28px 24px 28px 0;border-right:1px solid var(--rule)}
+.figs div + div{padding-left:24px}
+.figs div:last-child{border-right:0}
+.figs .on{background:var(--volt);padding-left:24px}
+.fig{font-size:clamp(56px,7vw,104px);line-height:.9;font-variant-numeric:tabular-nums}
+.figs p{margin-top:12px;font-size:15px;font-weight:500;color:var(--muted)}
+.figs .on p{color:var(--ink)}
+@media (max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div{border-bottom:1px solid var(--rule)}.figs div:nth-child(2){border-right:0}.figs div:nth-child(3){padding-left:0}}
+
+/* sections */
+section{padding-block:clamp(72px,11vh,128px)}
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:end;margin-bottom:40px}
+.head p{font-size:18px;color:var(--muted)}
+@media (max-width:860px){.head{grid-template-columns:minmax(0,1fr)}}
+
+/* work photos */
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:40px}
+.shots figure{margin:0}
+.shots img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);background:var(--paper-3)}
+.shots figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+.shots figcaption b{display:block;color:var(--ink);font-weight:500}
+@media (max-width:640px){.shots{grid-template-columns:repeat(3,78%);overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(var(--pad) * -1);padding-right:var(--pad)}.shots figure{scroll-snap-align:start}}
+
+/* results sheet */
+.sheet{width:100%;border-collapse:collapse;border-top:2px solid var(--rule-2);border-bottom:2px solid var(--rule-2)}
+.sheet th{font:500 14px/1.4 var(--body);color:var(--muted);text-align:left;padding:14px 16px 14px 0}
+.sheet td{border-top:1px solid var(--rule);padding:18px 16px 18px 0;vertical-align:top}
+.sheet .d{font:500 15px/1.5 var(--mono);white-space:nowrap;width:1%}
+.sheet .e{font:800 clamp(22px,2vw,28px)/1.05 var(--display);text-transform:uppercase}
+.sheet .x{color:var(--muted);font-size:15px}
+.sheet .kind{font-weight:500;font-size:14px;white-space:nowrap}
+.sheet tr.hi td{background:var(--paper-2)}
+.sheet tr.hi .kind span{background:var(--volt);padding:2px 8px;border-radius:var(--r)}
+.note{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);margin-top:32px}
+.note p{font-size:19px}
+.src{font-size:14px;color:var(--muted)}
+.src a{color:var(--muted)}
+@media (max-width:760px){
+  .sheet thead{display:none}
+  .sheet tr{display:grid;grid-template-columns:minmax(0,1fr) auto;border-top:1px solid var(--rule);padding:16px 0}
+  .sheet td{border:0;padding:0}
+  .sheet .d{grid-column:1;order:-1;margin-bottom:6px}
+  .sheet .kind{grid-column:2;grid-row:1;text-align:right}
+  .sheet .e,.sheet .x{grid-column:1 / -1}
+  .sheet .x{margin-top:6px}
+  .sheet tr.hi{background:var(--paper-2);margin-inline:-12px;padding-inline:12px}
+  .sheet tr.hi td{background:none}
+  .note{grid-template-columns:minmax(0,1fr)}
+}
+
+/* case blocks */
+.case{border-top:2px solid var(--rule-2);padding-top:32px}
+.case + .case{margin-top:clamp(72px,10vh,112px)}
+.case-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);margin-bottom:40px}
+.case-top .k{font-weight:500;font-size:15px;color:var(--muted);margin-bottom:12px}
+.case-top p{color:var(--ink-2)}
+.case-top p + p{margin-top:14px}
+@media (max-width:860px){.case-top{grid-template-columns:minmax(0,1fr)}}
+
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.stages li{list-style:none;padding:24px 20px 28px;border-right:1px solid var(--rule)}
+.stages li:first-child{padding-left:0}
+.stages li:last-child{border-right:0;background:var(--volt);padding-left:20px}
+.stages .fig{font-size:clamp(48px,5vw,72px)}
+.stages b{display:block;margin-top:20px;font:800 20px/1.1 var(--display);text-transform:uppercase}
+.stages p{margin-top:6px;font-size:15px;color:var(--ink-2)}
+.stages{padding:0}
+@media (max-width:860px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stages li{border-bottom:1px solid var(--rule)}.stages li:nth-child(2){border-right:0}.stages li:nth-child(3){padding-left:0}}
+
+.rank{list-style:none;padding:0;counter-reset:r;border-top:1px solid var(--rule)}
+.rank li{counter-increment:r}
+.rank a{display:grid;grid-template-columns:56px 128px minmax(0,1fr) 120px;gap:20px;align-items:center;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none;transition:background-color .2s}
+.rank a:hover{background:var(--paper-2)}
+.rank a::before{content:counter(r);font:800 40px/1 var(--display);color:var(--rule-2)}
+.rank img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+.rank .tt{font-weight:500;line-height:1.35}
+.rank .v{text-align:right;font:500 22px/1 var(--mono);font-variant-numeric:tabular-nums}
+.rank li:first-child .v{background:var(--volt);padding:8px 10px;border-radius:var(--r);justify-self:end}
+@media (max-width:640px){.rank a{grid-template-columns:32px 88px minmax(0,1fr);gap:12px}.rank a::before{font-size:28px}.rank img{width:88px}.rank .v{grid-column:3;text-align:left;font-size:16px}.rank li:first-child .v{justify-self:start;padding:4px 8px}}
+
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--rule)}
+.pair div{padding:24px 24px 0 0}
+.pair div + div{padding-left:24px;border-left:1px solid var(--rule)}
+
+/* offer */
+.offer{background:var(--paper-2);border-top:2px solid var(--rule-2)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.grid4 div{padding:28px 20px 8px;border-right:1px solid var(--rule)}
+.grid4 div:first-child{padding-left:0}
+.grid4 div:last-child{border-right:0}
+.grid4 h3{margin-bottom:12px}
+.grid4 p{font-size:15px;color:var(--ink-2)}
+.grid4 .proof{margin-top:14px;font:500 14px/1.5 var(--mono);color:var(--ink)}
+@media (max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4 div{border-bottom:1px solid var(--rule)}.grid4 div:nth-child(2){border-right:0}.grid4 div:nth-child(3){padding-left:0}}
+@media (max-width:520px){.grid4,.pair,.stages,.figs{grid-template-columns:minmax(0,1fr)}.grid4 div,.stages li,.figs div,.pair div{border-right:0!important;padding-left:0}.pair div + div{border-left:0;border-top:1px solid var(--rule);margin-top:24px}.stages li:last-child,.figs .on{padding-left:16px}.figs div + div{padding-left:0}}
+
+/* experience + links */
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;border-top:2px solid var(--rule-2)}
+.links a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.links strong{display:block;font:800 22px/1.1 var(--display);text-transform:uppercase}
+.links span{font-size:15px;color:var(--muted)}
+.links a:hover strong{text-decoration:underline;text-decoration-color:var(--volt-deep);text-underline-offset:4px}
+@media (max-width:760px){.links{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact h2{font-size:clamp(56px,9vw,140px);line-height:.88}
+.contact p{color:var(--on-ink-2);margin-top:24px;font-size:18px}
+.mail{display:inline-block;margin-top:40px;font:800 clamp(28px,4.6vw,64px)/1 var(--display);color:var(--volt);text-decoration:none;overflow-wrap:anywhere;border-bottom:2px solid currentColor;padding-bottom:6px}
+.mail:hover{color:oklch(94% .16 120)}
+.contact .actions{margin-top:36px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:96px;padding-top:20px;border-top:1px solid oklch(30% .06 258);font-size:14px;color:var(--on-ink-2)}
+</style>
+</head>
+<body>
+<a class="skip" href="#crowds">Skip to the work</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Sanghyun Seo</a>
+    <nav aria-label="Main">
+      <a class="hide-s" href="#crowds">Stadium</a>
+      <a class="hide-s" href="#work">Work</a>
+      <a class="hide-s" href="#experience">Experience</a>
+      <a class="btn btn-volt" href="mailto:ggoo1150@gmail.com">Email me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="ink hero">
+    <div class="wrap">
+      <div>
+        <h1><span>Watch.</span><span>Buy.</span><span class="v">Return.</span></h1>
+        <p class="lede">I'm Sanghyun Seo, an MSc Sport Marketing student in London looking for a marketing internship in sport, at a club, an agency or a sportswear brand. I've grown a football YouTube channel to <b>842,000 views</b> and worked event days at <b>Tottenham Hotspur Stadium</b>.</p>
+        <div class="actions">
+          <a class="btn btn-volt" href="mailto:ggoo1150@gmail.com">Email me</a>
+          <a class="btn btn-line" href="#work">See the work</a>
+        </div>
+      </div>
+      <div>
+        <div class="wall">
+          <figure><a href="https://www.youtube.com/watch?v=hT1XRclhLkU" target="_blank" rel="noopener" aria-label="Watch the Jude Bellingham film on YouTube"><img src="img/hT1XRclhLkU.jpg" alt="Mort Ball thumbnail: Jude Bellingham"><span class="tag">200K views</span></a><figcaption><b>Jude Bellingham,</b> the man who will carry Real Madrid's future</figcaption></figure>
+          <figure><a href="https://www.youtube.com/watch?v=FeAojXCw_I4" target="_blank" rel="noopener" aria-label="Watch the winter transfer window video on YouTube"><img src="img/FeAojXCw_I4_s.jpg" alt="Mort Ball thumbnail: Premier League managers"></a><figcaption><span class="vw">74K views</span> <b>The winter window:</b> who the Big Six want</figcaption></figure>
+          <figure><a href="https://www.youtube.com/watch?v=b_bEk_TblSs" target="_blank" rel="noopener" aria-label="Watch the Vincent Kompany video on YouTube"><img src="img/b_bEk_TblSs_s.jpg" alt="Mort Ball thumbnail: Vincent Kompany"></a><figcaption><span class="vw">38K views</span> <b>Kompany:</b> why Bayern hired a relegated manager</figcaption></figure>
+        </div>
+        <p class="wall-cap">Mort Ball, my Korean football channel. I research, script, edit and design every video. Titles translated from Korean.</p>
+      </div>
+    </div>
+    <div class="ribbon" aria-label="Event days I've worked at Tottenham Hotspur Stadium">
+      <b><span>Worked at </span>Tottenham Hotspur Stadium</b>
+      <div class="track">
+        <ul>
+          <li>Premier League matchdays <time>2025 to now</time></li>
+          <li>NFL London, Vikings v Browns <time>5 Oct 2025</time></li>
+          <li>NFL London, Broncos v Jets <time>12 Oct 2025</time></li>
+          <li>BTS, ARIRANG night one <time>6 Jul 2026</time></li>
+          <li>BTS, ARIRANG night two <time>7 Jul 2026</time></li>
+          <li>BIGBANG, XX: COSMOS <time>26 Sep 2026</time></li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Premier League matchdays <time>2025 to now</time></li>
+          <li>NFL London, Vikings v Browns <time>5 Oct 2025</time></li>
+          <li>NFL London, Broncos v Jets <time>12 Oct 2025</time></li>
+          <li>BTS, ARIRANG night one <time>6 Jul 2026</time></li>
+          <li>BTS, ARIRANG night two <time>7 Jul 2026</time></li>
+          <li>BIGBANG, XX: COSMOS <time>26 Sep 2026</time></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="figs" aria-label="Key figures">
+      <div class="on"><div class="fig">842K</div><p>Views earned on my own channel</p></div>
+      <div><div class="fig">397</div><p>Instagram posts analysed for a strategy</p></div>
+      <div><div class="fig">5</div><p>NFL and K-pop event days at Tottenham Hotspur Stadium</p></div>
+      <div><div class="fig">2</div><p>Premier League seasons on matchday retail</p></div>
+    </div>
+  </div>
+
+  <section id="crowds">
+    <div class="wrap">
+      <div class="head">
+        <h2>One stadium,<br>four crowds</h2>
+        <p>Tottenham Hotspur Stadium hosts more than football. I've worked retail through Premier League matchdays, NFL London games and two of the biggest K-pop shows the city has seen.</p>
+      </div>
+      <div class="shots">
+        <figure><img src="img/work/matchday.jpg" alt="Sanghyun in a yellow staff top outside Tottenham Hotspur Stadium at night" loading="lazy"><figcaption><b>Premier League matchday</b>Outside the stadium on a work day</figcaption></figure>
+        <figure><img src="img/work/bts.jpg" alt="Sanghyun working the shop floor on BTS concert day, wearing a headset" loading="lazy"><figcaption><b>BTS concert day</b>On the shop floor, July 2026</figcaption></figure>
+        <figure><img src="img/work/bigbang.jpg" alt="Sanghyun next to the BIGBANG world tour screen inside the stadium" loading="lazy" style="object-position:86% 50%"><figcaption><b>BIGBANG concert day</b>Inside the stadium, September 2026</figcaption></figure>
+      </div>
+      <table class="sheet">
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Crowd</th></tr></thead>
+        <tbody>
+          <tr><td class="d">2025 to now</td><td><div class="e">Premier League matchdays</div><div class="x">Tottenham Hotspur home games, now in my second season.</div></td><td class="kind">Football</td></tr>
+          <tr><td class="d">5 Oct 2025</td><td><div class="e">NFL London: Minnesota Vikings v Cleveland Browns</div><div class="x">The first of two 2025 NFL games at the only purpose-built NFL stadium outside the US.</div></td><td class="kind">NFL</td></tr>
+          <tr><td class="d">12 Oct 2025</td><td><div class="e">NFL London: Denver Broncos v New York Jets</div><div class="x">The second Tottenham game of the 2025 London series.</div></td><td class="kind">NFL</td></tr>
+          <tr class="hi"><td class="d">6 Jul 2026</td><td><div class="e">BTS: ARIRANG World Tour, night one</div><div class="x">The only UK dates on the tour. Both nights sold out.</div></td><td class="kind"><span>K-pop</span></td></tr>
+          <tr class="hi"><td class="d">7 Jul 2026</td><td><div class="e">BTS: ARIRANG World Tour, night two</div><div class="x">About 130,000 fans across the two nights, as reported.</div></td><td class="kind"><span>K-pop</span></td></tr>
+          <tr><td class="d">26 Sep 2026</td><td><div class="e">BIGBANG: 20th anniversary tour, XX: COSMOS</div><div class="x">The group's first London show in nearly 14 years, and the only European date.</div></td><td class="kind">K-pop</td></tr>
+        </tbody>
+      </table>
+      <div class="note">
+        <p>Working such different events in one building has shown me how differently each crowd shops.</p>
+        <p class="src">Sources: <a href="https://www.tottenhamhotspurstadium.com/whats-on/2026/bts" target="_blank" rel="noopener">BTS at the stadium</a>, <a href="https://www.tottenhamhotspurstadium.com/events/1070339/big-bang" target="_blank" rel="noopener">BIGBANG at the stadium</a>, <a href="https://www.nfl.com/news/nfl-announces-2025-international-games-to-feature-seven-games-in-five-countries" target="_blank" rel="noopener">NFL 2025 international games</a>, <a href="https://www.hellorayo.co.uk/downtown/entertainment/music/bts-tour-2026" target="_blank" rel="noopener">BTS attendance report</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <h2>The work</h2>
+        <p>Three projects, three skills a sport marketing team hires for: social strategy, audience growth and live brand activation.</p>
+      </div>
+
+      <article class="case">
+        <div class="case-top">
+          <div>
+            <p class="k">Social strategy. MSc Sport Marketing report, November 2026</p>
+            <h3>USA Fencing: turning Instagram viewers into beginners</h3>
+          </div>
+          <p>If someone new to fencing lands on the federation's Instagram, does anything help them take a first step? I took the account apart post by post to find out.</p>
+        </div>
+        <ol class="stages">
+          <li><div class="fig">397</div><b>Collect</b><p>Every post over 90 days: 290 feed posts and 107 Reels.</p></li>
+          <li><div class="fig">5</div><b>Benchmark</b><p>Compared five Olympic federations' accounts in Excel.</p></li>
+          <li><div class="fig">0</div><b>Find</b><p>Captioned posts that showed a beginner a price or a trial offer. Question-led Reels drew no more comments either.</p></li>
+          <li><div class="fig">240K</div><b>Propose</b><p>A 12-week Instagram pilot with four measurable targets, led by 240,000 seven-day views.</p></li>
+        </ol>
+        <p class="src" style="margin-top:16px">Account studied: <a href="https://www.instagram.com/usafencing/" target="_blank" rel="noopener">@usafencing</a>. Full report on request.</p>
+      </article>
+
+      <article class="case">
+        <div class="case-top">
+          <div>
+            <p class="k">Audience growth. Mort Ball, founder and creator, 2022 to 2026</p>
+            <h3>A media brand for fans Korean media wasn't serving</h3>
+          </div>
+          <div>
+            <p>Korean fans follow European football closely but mostly get translated headlines. I launched Mort Ball to tell them the full story, and ran every part: research, scripts, Final Cut Pro edits, Photoshop thumbnails and filming outside Premier League training grounds.</p>
+            <p>The data showed me where demand was: four of my six most-watched videos are about Real Madrid, and all six are built on one clear question or one player.</p>
+          </div>
+        </div>
+        <ol class="rank">
+          <li><a href="https://www.youtube.com/watch?v=hT1XRclhLkU" target="_blank" rel="noopener"><img src="img/hT1XRclhLkU_s.jpg" alt="" loading="lazy"><span class="tt">Jude Bellingham, the man who will carry Real Madrid's future</span><span class="v">200K</span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=FeAojXCw_I4" target="_blank" rel="noopener"><img src="img/FeAojXCw_I4_s.jpg" alt="" loading="lazy"><span class="tt">The Premier League winter window: who the Big Six want</span><span class="v">74K</span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=b_bEk_TblSs" target="_blank" rel="noopener"><img src="img/b_bEk_TblSs_s.jpg" alt="" loading="lazy"><span class="tt">Why did Bayern hire the manager who got his team relegated?</span><span class="v">38K</span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=7FXbA0w7fvo" target="_blank" rel="noopener"><img src="img/7FXbA0w7fvo_s.jpg" alt="" loading="lazy"><span class="tt">Real Madrid's third Galácticos: Mbappé, Vinícius, Bellingham</span><span class="v">35K</span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=FBMDa4ts6Nc" target="_blank" rel="noopener"><img src="img/FBMDa4ts6Nc_s.jpg" alt="" loading="lazy"><span class="tt">Why is Ancelotti leaving Real Madrid? The story behind it</span><span class="v">26K</span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=1K_rhJnRuUg" target="_blank" rel="noopener"><img src="img/1K_rhJnRuUg_s.jpg" alt="" loading="lazy"><span class="tt">Kylian Mbappé, heir to the Ballon d'Or</span><span class="v">18K</span></a></li>
+        </ol>
+        <p class="src" style="margin-top:16px">Titles translated from Korean. 174 videos and 842,000 views in total on <a href="https://www.youtube.com/@MortBall12" target="_blank" rel="noopener">the channel</a>.</p>
+      </article>
+
+      <article class="case">
+        <div class="case-top">
+          <div>
+            <p class="k">Brand activation. Paris Saint-Germain, Seoul, February 2024</p>
+            <h3>A European club's pop-up in the Korean market</h3>
+          </div>
+          <p>Staff at PSG's pop-up store during the club's retail push in Korea, serving local fans and tourists in Korean and English.</p>
+        </div>
+        <div class="pair">
+          <div><div class="fig">300+</div><p class="muted" style="margin-top:10px">Visitors served a day</p></div>
+          <div><div class="fig">30%+</div><p class="muted" style="margin-top:10px">International tourists, so most days ran in two languages</p></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="offer">
+    <div class="wrap">
+      <div class="head">
+        <h2>What I bring to your team</h2>
+        <p>Each one comes with proof on this page.</p>
+      </div>
+      <div class="grid4">
+        <div><h3>Video content</h3><p>Research, scripting, editing and packaging, done solo and judged on views.</p><p class="proof">842K views, 174 videos</p></div>
+        <div><h3>Social analysis</h3><p>Content audits, benchmarking and targets you can measure, in Excel and JASP.</p><p class="proof">397 posts, 5 federations</p></div>
+        <div><h3>Live fan contact</h3><p>High-volume retail across football, the NFL and stadium concerts.</p><p class="proof">2 seasons, 5 event days</p></div>
+        <div><h3>The Korean market</h3><p>Native Korean, fluent English, basic Japanese. Useful for clubs, leagues and brands growing in Asia.</p><p class="proof">842K Korean-language views</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="head">
+        <h2>Experience</h2>
+        <p>Also: led 200+ trainees as a squad leader in the Korean army, and redesigned training so each one got 9 to 11 practice sessions instead of 2.</p>
+      </div>
+      <table class="sheet">
+        <thead><tr><th scope="col">Dates</th><th scope="col">Role</th><th scope="col">Type</th></tr></thead>
+        <tbody>
+          <tr class="hi"><td class="d">2026 to 2027</td><td><div class="e">MSc Sport Marketing, Loughborough University London</div><div class="x">Future Leaders Scholarship, £10,000. Sport Marketing, Sport Business Statistics and Analytics, Contemporary Sport Business.</div></td><td class="kind"><span>Now</span></td></tr>
+          <tr><td class="d">2025 to now</td><td><div class="e">Retail and matchday operations, Tottenham Hotspur</div><div class="x">Premier League matchdays, NFL London games and stadium concerts.</div></td><td class="kind">Sport</td></tr>
+          <tr><td class="d">2026 to now</td><td><div class="e">Barista, Gail's Bakery</div><div class="x">High-volume premium café in London, alongside full-time study.</div></td><td class="kind">Service</td></tr>
+          <tr><td class="d">2022 to 2026</td><td><div class="e">Founder and creator, Mort Ball</div><div class="x">Korean-language football channel. 174 videos, 842,000 views, 4,500 subscribers.</div></td><td class="kind">Media</td></tr>
+          <tr><td class="d">2024</td><td><div class="e">Pop-up store staff, Paris Saint-Germain</div><div class="x">Brand activation in Seoul.</div></td><td class="kind">Sport</td></tr>
+          <tr><td class="d">2024</td><td><div class="e">BA Political Science and Diplomacy, Kyonggi University</div><div class="x">Graduated February 2024.</div></td><td class="kind">Study</td></tr>
+          <tr><td class="d">2018 to 2020</td><td><div class="e">Squad leader and senior driving instructor, Republic of Korea Army</div><div class="x">Led 200+ trainees.</div></td><td class="kind">Leadership</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+  <section class="ink contact" id="contact">
+    <div class="wrap">
+      <h2>Need someone<br>who knows fans?</h2>
+      <p>I'm on a UK Student visa: part-time internships during term, fuller placements in the holidays. Sportswear brands, clubs, leagues, agencies and venues.</p>
+      <a class="mail" href="mailto:ggoo1150@gmail.com">ggoo1150@gmail.com</a>
+      <div class="actions">
+        <a class="btn btn-line" href="https://www.linkedin.com/in/sanghyun-seo-923424334/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-line" href="https://www.youtube.com/@MortBall12" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn btn-line" href="mailto:ggoo1150@gmail.com?subject=CV%20request">Ask for my CV</a>
+      </div>
+      <div class="foot"><span>Sanghyun Seo, 서상현</span><span>London and Seoul, 2026</span></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
